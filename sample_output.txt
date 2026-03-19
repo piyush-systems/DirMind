@@ -1,0 +1,43 @@
+📁 DIRECTORY REPORT
+==============================
+🔍 Scanning: C:/Users/Example/Downloads
+✅ Scan complete
+
+📊 FILE DISTRIBUTION
+------------------------------
+.jpg: 10
+.png: 6
+.mp4: 2
+.pdf: 5
+.docx: 3
+.py: 4
+.txt: 2
+(no extension): 1
+
+📊 CATEGORY DISTRIBUTION
+------------------------------
+Images: 16
+Videos: 2
+Documents: 8
+Code: 4
+Others: 3
+
+📦 SUMMARY
+------------------------------
+Total files: 33
+Total folders: 4
+Total size: 420.80 KB
+
+🧠 FOLDER HEALTH
+------------------------------
+Score: 58/100
+Reasons:
+- Too many mixed file types
+- Too many files in one folder
+
+💡 SUGGESTIONS
+------------------------------
+- Create 'Images' folder and move 16 files
+- Create 'Documents' folder and move 8 files
+- Create 'Code' folder and move 4 files
+- Review uncategorized files manually
